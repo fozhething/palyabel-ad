@@ -1,0 +1,10 @@
+{
+  "name": "杂物收集试玩版",
+  "uuid": "32e453ec-6e5f-4574-88f2-0dc582210215",
+  "creator": { "version": "3.8.3" },
+  "private": true,
+  "scripts": {
+    "pack": "node tools/playable/pack-playable.mjs",
+    "validate": "node tools/playable/validate-playable.mjs --preview build/playable/playable-douyin.zip"
+  }
+}
